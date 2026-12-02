@@ -1,3 +1,3 @@
-last_refresh=2026-12-01 18:19 CT
+last_refresh=2026-12-02 01:20 CT
 ss_cars=123
 bon_cars=125
