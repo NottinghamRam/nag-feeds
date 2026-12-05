@@ -1,0 +1,14 @@
+
+# Claude / Codex local-only files (added Dec 5, 2026; see brain/FILE-LAYOUT-PLAN.md)
+.claude/settings.local.json
+CLAUDE.local.md
+.claude/worktrees/
+.codex/
+# Never commit customer data or private exports
+customer-data/
+*.pst
+# Office lock files and Windows clutter
+~$*
+desktop.ini
+ehthumbs.db
+$RECYCLE.BIN/
