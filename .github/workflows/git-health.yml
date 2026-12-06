@@ -1,0 +1,97 @@
+# Git health (Scott, Dec 6 3:19-3:26 PM: git cleanup + auto-delete merged branches).
+# WILL DO: delete a branch only when its pull request MERGED and the branch has nothing newer
+#          than what merged (branch tip == PR head). Runs when a PR merges, weekly, and when this file changes.
+# MUST NOT DO: touch the default branch, branches with an open PR, branches with unmerged work,
+#          job branches (KEEP below), or any branch with a commit in the last 24 hours (sweep only).
+# Dry run: run with "Run workflow" and dry_run=true (default true for manual runs) to only list.
+# Smoke test: after deleting, re-list branches and fail loudly if the default or a KEEP branch is missing.
+# Undo: a deleted branch can be restored from its merged PR page ("Restore branch").
+name: git-health
+on:
+  pull_request:
+    types: [closed]
+  schedule:
+    - cron: "17 12 * * 1"   # Mondays ~6:17 AM Central
+  push:
+    branches: [main]
+    paths: [".github/workflows/git-health.yml"]
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Only list what would be deleted"
+        default: "true"
+permissions:
+  contents: write
+  pull-requests: read
+concurrency: git-health
+jobs:
+  sweep:
+    if: github.event_name != 'pull_request' || github.event.pull_request.merged == true
+    runs-on: ubuntu-latest
+    steps:
+      - name: Delete merged branches (with smoke test)
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          REPO: ${{ github.repository }}
+          EVENT: ${{ github.event_name }}
+          PR_REF: ${{ github.event.pull_request.head.ref }}
+          PR_SHA: ${{ github.event.pull_request.head.sha }}
+          PR_REPO: ${{ github.event.pull_request.head.repo.full_name }}
+          DRY_RUN: ${{ github.event.inputs.dry_run || 'false' }}
+        shell: python
+        run: |
+          import json, os, re, sys, urllib.request, urllib.parse, datetime as dt
+          T, R = os.environ["GH_TOKEN"], os.environ["REPO"]
+          DRY = os.environ["DRY_RUN"].lower() == "true"
+          KEEP = re.compile(r"^(briefs|claude/pc-reports|claude/qa-reports|claude/project-thread-e0r9qa|(claude/)?frames-.*|pc-rescue-.*)$")
+          def call(path, method="GET"):
+              req = urllib.request.Request("https://api.github.com/" + path, method=method,
+                  headers={"Authorization": "Bearer " + T, "Accept": "application/vnd.github+json"})
+              with urllib.request.urlopen(req) as r:
+                  b = r.read()
+                  return json.loads(b) if b else None
+          def pages(path):
+              out, p = [], 1
+              while True:
+                  d = call(f"{path}{'&' if '?' in path else '?'}per_page=100&page={p}")
+                  out += d
+                  if len(d) < 100: return out
+                  p += 1
+          default = call(f"repos/{R}")["default_branch"]
+          branches = {b["name"]: b["commit"]["sha"] for b in pages(f"repos/{R}/branches")}
+          prs = pages(f"repos/{R}/pulls?state=all")
+          byhead = {}
+          for p in prs:
+              if p["head"]["repo"] and p["head"]["repo"]["full_name"].lower() == R.lower():
+                  byhead.setdefault(p["head"]["ref"], []).append(p)
+          def safe(name, sha):
+              if name == default or KEEP.match(name): return False
+              ps = byhead.get(name, [])
+              if any(p["state"] == "open" for p in ps): return False
+              return any(p.get("merged_at") and p["head"]["sha"] == sha for p in ps)
+          if os.environ["EVENT"] == "pull_request":
+              ref = os.environ["PR_REF"]
+              if os.environ["PR_REPO"].lower() != R.lower() or ref not in branches: sys.exit(0)
+              todo = [ref] if branches[ref] == os.environ["PR_SHA"] and safe(ref, branches[ref]) else []
+          else:
+              cutoff = dt.datetime.now(dt.timezone.utc) - dt.timedelta(hours=24)
+              todo = []
+              for n, sha in sorted(branches.items()):
+                  if not safe(n, sha): continue
+                  when = call(f"repos/{R}/commits/{sha}")["commit"]["committer"]["date"]
+                  if dt.datetime.fromisoformat(when.replace("Z", "+00:00")) > cutoff: continue
+                  todo.append(n)
+          print(f"{'DRY RUN: would delete' if DRY else 'Deleting'} {len(todo)} of {len(branches)} branches")
+          for n in todo: print("  -", n)
+          if DRY: sys.exit(0)
+          for n in todo:
+              call(f"repos/{R}/git/refs/heads/{urllib.parse.quote(n, safe='')}", "DELETE")
+          after = {b["name"] for b in pages(f"repos/{R}/branches")}
+          must = {default} | {n for n in branches if KEEP.match(n)}
+          missing = sorted(must - after)
+          leftover = sorted(set(todo) & after)
+          print(f"SMOKE: {len(after)} branches remain; default + {len(must)-1} job branches checked")
+          if missing or leftover:
+              print("SMOKE FAILED. missing:", missing, "not deleted:", leftover); sys.exit(1)
+          with open(os.environ["GITHUB_STEP_SUMMARY"], "a") as f:
+              f.write(f"Deleted {len(todo)} merged branches; {len(after)} remain. Smoke test passed.\n")
