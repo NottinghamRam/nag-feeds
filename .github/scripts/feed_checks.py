@@ -4,7 +4,9 @@
 Google Merchant Center, Meta and AI assistants fetch these files from main, so a bad file must never merge.
 WILL DO: for each store feed (ss, bon):
   - Google TSV parses, has the required columns, at least MIN_CARS rows, unique VINs, every price > 0,
-    links on the store's own site, dealership_name exactly "Sulphur Springs Dodge" / "Bonham Chrysler".
+    links on the store's own site, dealership_name exactly "Sulphur Springs Dodge" / "Bonham Chrysler"
+    and matching the row's store_code (Scott Dec 7 5:38 PM: each feed also lists the other store's cars,
+    with that car's true store_code and dealership; every row still links to the feed's own site).
   - Listing CSV (ss_inventory.csv / bon_inventory.csv): days_on_market blank (no unit age in public files).
   - ChatGPT .jsonl.gz and AI .json parse; every item has a price and a url/link.
   - No old store names anywhere; status.txt has last_refresh.
@@ -14,6 +16,7 @@ Dry run: python3 .github/scripts/feed_checks.py   (same checks, read-only, print
 import csv, gzip, json, os, re, sys
 MIN_CARS = 100
 STORES = {"ss": ("Sulphur Springs Dodge", "ssdodge.com"), "bon": ("Bonham Chrysler", "bonhamchrysler.com")}
+CODE_NAME = {"45766": "Sulphur Springs Dodge", "550": "Bonham Chrysler"}  # Merchant Center store codes
 REQUIRED = ["id", "vin", "title", "link", "image_link", "price", "condition", "brand", "model", "year", "availability", "store_code", "dealership_name"]
 OLD_NAME = re.compile(r"Nottingham (CDJR|Chrysler Dodge Jeep Ram)", re.I)
 csv.field_size_limit(10**8)
@@ -35,7 +38,9 @@ for tag, (name, domain) in STORES.items():
         m = re.match(r"^(\d+(\.\d+)?) USD$", r.get("price", "").strip())
         if not m or float(m.group(1)) <= 0: bad(f"{f}:{i}: price is not a positive 'NNNN USD' value"); 
         if domain not in r.get("link", ""): bad(f"{f}:{i}: link is not on {domain}")
-        if r.get("dealership_name", "") != name: bad(f"{f}:{i}: dealership_name must be exactly \"{name}\"")
+        code = r.get("store_code", "").strip()
+        if code not in CODE_NAME: bad(f"{f}:{i}: store_code {code!r} is not one of our stores {sorted(CODE_NAME)}")
+        elif r.get("dealership_name", "") != CODE_NAME[code]: bad(f"{f}:{i}: dealership_name must be exactly \"{CODE_NAME[code]}\" for store_code {code}")
     inv = f"{tag}_inventory.csv"
     if os.path.exists(inv):
         irows = list(csv.DictReader(open(inv, encoding="utf-8")))
