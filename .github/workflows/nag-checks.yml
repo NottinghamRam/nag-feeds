@@ -1,0 +1,24 @@
+# NAG checks (Phase 2, Scott Dec 6 10:06 PM). See .github/scripts/nag_checks.py for WILL DO / MUST NOT DO.
+# Checks only the files a change touches, so old files never block new work.
+name: nag-checks
+on:
+  pull_request:
+  push:
+    branches: [master, main]
+permissions:
+  contents: read
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Self-test the checks
+        run: python3 .github/scripts/test_nag_checks.py
+      - name: Check changed files
+        env:
+          BASE_SHA: ${{ github.event.pull_request.base.sha || github.event.before }}
+        run: python3 .github/scripts/nag_checks.py
+      - name: Pre-publish feed checks (Google, Meta, ChatGPT, AI files)
+        run: python3 .github/scripts/feed_checks.py
