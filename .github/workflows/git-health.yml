@@ -42,7 +42,7 @@ jobs:
           DRY_RUN: ${{ github.event.inputs.dry_run || 'false' }}
         shell: python
         run: |
-          import json, os, re, sys, urllib.request, urllib.parse, urllib.error, datetime as dt
+          import json, os, re, sys, urllib.request, urllib.parse, urllib.error, time, datetime as dt
           T, R = os.environ["GH_TOKEN"], os.environ["REPO"]
           DRY = os.environ["DRY_RUN"].lower() == "true"
           KEEP = re.compile(r"^(briefs|claude/pc-reports|claude/qa-reports|claude/project-thread-e0r9qa|(claude/)?frames-.*|pc-rescue-.*)$")
@@ -105,6 +105,20 @@ jobs:
           missing = sorted(must - set(after))
           kept += [n for n in deleted if n in after and after[n] != branches[n]]
           leftover = sorted(n for n in deleted if after.get(n) == branches[n])
+          # GitHub's branch list lags a delete by a few seconds: confirm each leftover one by one.
+          for _ in range(3):
+              if not leftover: break
+              time.sleep(5)
+              still = []
+              for n in leftover:
+                  try:
+                      now = call(f"repos/{R}/branches/{urllib.parse.quote(n, safe='')}")["commit"]["sha"]
+                  except urllib.error.HTTPError as e:
+                      if e.code == 404: continue
+                      raise
+                  if now != branches[n]: kept.append(n)
+                  else: still.append(n)
+              leftover = still
           for n in sorted(kept): print("  kept:", n, "(re-pushed since merge)")
           print(f"SMOKE: {len(after)} branches remain; default + {len(must)-1} job branches checked")
           if missing or leftover:
