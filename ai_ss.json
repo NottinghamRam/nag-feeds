@@ -150,24 +150,6 @@
 "image": "https://images.app.ridemotive.com/hea3z7ac6fyf8otaabg4zwpcs3y1"
 },
 {
-"vin": "1C6PJTAG7TL158869",
-"title": "New 2026 Jeep Gladiator Texas Trail",
-"condition": "new",
-"year": "2026",
-"make": "Jeep",
-"model": "Gladiator",
-"trim": "Texas Trail",
-"price_usd": 37678,
-"msrp_usd": 48790,
-"mileage": "222 Miles",
-"color": "Bright White Clearcoat",
-"body_style": "Crew Cab",
-"drivetrain": "Four Wheel Drive",
-"fuel": "Gasoline",
-"url": "https://www.ssdodge.com/inventory/New_2026_Jeep_Gladiator_Texas_Trail-1C6PJTAG7TL158869",
-"image": "https://images.app.ridemotive.com/49znuj95hkii85dps03zqc3mo3h1"
-},
-{
 "vin": "1C6PJTAG8TL179536",
 "title": "New 2026 Jeep Gladiator Texas Trail",
 "condition": "new",
@@ -1606,6 +1588,24 @@
 "fuel": "Gasoline",
 "url": "https://www.ssdodge.com/inventory/Used_2022_Chevrolet_Tahoe_Z71-1GNSKPKD5NR171834",
 "image": "https://images.app.ridemotive.com/0w3avaoyl8se4f1qo61w9kxygcxl"
+},
+{
+"vin": "3D7KS28L79G540893",
+"title": "Used 2009 Dodge Ram 2500 SXT",
+"condition": "used",
+"year": "2009",
+"make": "Dodge",
+"model": "Ram 2500",
+"trim": "SXT",
+"price_usd": 18224,
+"msrp_usd": null,
+"mileage": "0 Miles",
+"color": "Bright Silver Metallic",
+"body_style": "Quad Cab 6'6\" Box",
+"drivetrain": "4-Wheel Drive",
+"fuel": "Diesel",
+"url": "https://www.ssdodge.com/inventory/Used_2009_Dodge_Ram_2500_SXT-3D7KS28L79G540893",
+"image": "https://images.app.ridemotive.com/w1k9szff1y6hsfsxrljmabqu6k6c"
 },
 {
 "vin": "2FMPK4J92RBA14373",
