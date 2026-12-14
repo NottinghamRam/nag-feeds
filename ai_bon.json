@@ -231,7 +231,7 @@
 "trim": "Limited",
 "price_usd": 47128,
 "msrp_usd": 52315,
-"mileage": "8 Miles",
+"mileage": "9 Miles",
 "color": "Fathom Blue Pearlcoat",
 "body_style": "Sport Utility",
 "drivetrain": "Rear Wheel Drive",
@@ -309,7 +309,7 @@
 "drivetrain": "Four Wheel Drive",
 "fuel": "Gasoline",
 "url": "https://www.bonhamchrysler.com/inventory/New_2026_Jeep_Wrangler_Sport-1C4PJXDN8TW203780",
-"image": "https://images.app.ridemotive.com/q4zd289ords5j6ru6mpn1edaalee"
+"image": "https://images.app.ridemotive.com/9hnhhwtxqv44hk28gx3hejcryzu2"
 },
 {
 "vin": "1C4PJXAN6TW202020",
@@ -345,7 +345,7 @@
 "drivetrain": "Four Wheel Drive",
 "fuel": "Gasoline",
 "url": "https://www.bonhamchrysler.com/inventory/New_2026_Jeep_Wrangler_Sport_S-1C4PJXDG5TW172666",
-"image": "https://images.app.ridemotive.com/u9rfso43uj0fvtv4qmgv2i971pn9"
+"image": "https://images.app.ridemotive.com/p0cj70f1dsmnfibv7svnzj7m3amd"
 },
 {
 "vin": "1C4PJXDG1TW172664",
@@ -453,7 +453,7 @@
 "drivetrain": "Four Wheel Drive",
 "fuel": "Hybrid",
 "url": "https://www.bonhamchrysler.com/inventory/New_2027_Ram_1500_Express-3C6RRFGG1V4507200",
-"image": "https://images.app.ridemotive.com/hlr25execc3jl9k0a9tioq3f2gdq"
+"image": "https://images.app.ridemotive.com/4why80qk72m3tvlzeeyn3gur9sx0"
 },
 {
 "vin": "1C6SRFGT8TN441875",
@@ -471,7 +471,7 @@
 "drivetrain": "Four Wheel Drive",
 "fuel": "Hybrid",
 "url": "https://www.bonhamchrysler.com/inventory/New_2026_Ram_1500_Express-1C6SRFGT8TN441875",
-"image": "https://images.app.ridemotive.com/a42jx81ly6q6m4u8k12h2pyh4rbp"
+"image": "https://images.app.ridemotive.com/y2msf949v374qgjlcy3bnj4x0x1k"
 },
 {
 "vin": "1C6SRFFP0TN233140",
@@ -615,7 +615,7 @@
 "drivetrain": "Four Wheel Drive",
 "fuel": "Gasoline",
 "url": "https://www.bonhamchrysler.com/inventory/New_2026_Ram_1500_Laramie-1C6SRFJP8TN211250",
-"image": "https://images.app.ridemotive.com/pzi9acrlkmhyifr2i91lud3mnhtd"
+"image": "https://images.app.ridemotive.com/ccep9y4mxqh4k2df6vivamfajr6u"
 },
 {
 "vin": "1C6SRFJT6TN296103",
@@ -633,7 +633,7 @@
 "drivetrain": "Four Wheel Drive",
 "fuel": "Hybrid",
 "url": "https://www.bonhamchrysler.com/inventory/New_2026_Ram_1500_Laramie-1C6SRFJT6TN296103",
-"image": "https://images.app.ridemotive.com/cejxycfo8pyj9lt30lw6axo593wt"
+"image": "https://images.app.ridemotive.com/awztma6xjr8gvwwdtfsfndaccfc7"
 },
 {
 "vin": "1C6SRFLT8VN586052",
@@ -672,6 +672,24 @@
 "image": "https://images.app.ridemotive.com/8yrerv8f5mxpmdsamj026pienhfc"
 },
 {
+"vin": "3C6UR5CJ9VG413232",
+"title": "New 2027 Ram 2500 Tradesman",
+"condition": "new",
+"year": "2027",
+"make": "Ram",
+"model": "2500",
+"trim": "Tradesman",
+"price_usd": 52692,
+"msrp_usd": 58760,
+"mileage": "3 Miles",
+"color": "Bright White Clearcoat",
+"body_style": "Crew Cab",
+"drivetrain": "Four Wheel Drive",
+"fuel": "Gasoline",
+"url": "https://www.bonhamchrysler.com/inventory/New_2027_Ram_2500_Tradesman-3C6UR5CJ9VG413232",
+"image": "https://images.app.ridemotive.com/ssp7spe7s6eq5io0zxk830loeiiw"
+},
+{
 "vin": "3C63R5CL7TG158140",
 "title": "New 2026 Ram 2500 Tradesman",
 "condition": "new",
@@ -699,7 +717,7 @@
 "trim": "Tradesman",
 "price_usd": 59912,
 "msrp_usd": 73485,
-"mileage": "401 Miles",
+"mileage": "402 Miles",
 "color": "Diamond Black Crystal Pearlcoat",
 "body_style": "Crew Cab",
 "drivetrain": "Four Wheel Drive",
@@ -717,7 +735,7 @@
 "trim": "Black Express",
 "price_usd": 62857,
 "msrp_usd": 75100,
-"mileage": "71 Miles",
+"mileage": "72 Miles",
 "color": "Silver Zynith",
 "body_style": "Crew Cab",
 "drivetrain": "Four Wheel Drive",
@@ -825,7 +843,7 @@
 "trim": "Tradesman",
 "price_usd": 60820,
 "msrp_usd": 73900,
-"mileage": "3 Miles",
+"mileage": "4 Miles",
 "color": "Diamond Black Crystal Pearlcoat",
 "body_style": "Crew Cab",
 "drivetrain": "Four Wheel Drive",
@@ -843,7 +861,7 @@
 "trim": "Tradesman",
 "price_usd": 63060,
 "msrp_usd": 76625,
-"mileage": "8 Miles",
+"mileage": "9 Miles",
 "color": "Ceramic Gray Clearcoat",
 "body_style": "Crew Cab",
 "drivetrain": "Four Wheel Drive",
@@ -861,7 +879,7 @@
 "trim": "Tradesman",
 "price_usd": 64980,
 "msrp_usd": 78950,
-"mileage": "8 Miles",
+"mileage": "9 Miles",
 "color": "Silver Zynith",
 "body_style": "Crew Cab",
 "drivetrain": "Four Wheel Drive",
@@ -879,7 +897,7 @@
 "trim": "Tradesman",
 "price_usd": 64980,
 "msrp_usd": 78950,
-"mileage": "8 Miles",
+"mileage": "9 Miles",
 "color": "Diamond Black Crystal Pearlcoat",
 "body_style": "Crew Cab",
 "drivetrain": "Four Wheel Drive",
@@ -1212,6 +1230,42 @@
 "image": "https://images.app.ridemotive.com/3augfegayljnc87yfpx753jspkg9"
 },
 {
+"vin": "1GCPSCEK2P1236609",
+"title": "Used 2023 CHEVROLET COLORADO",
+"condition": "used",
+"year": "2023",
+"make": "CHEVROLET",
+"model": "COLORADO",
+"trim": "",
+"price_usd": 28220,
+"msrp_usd": null,
+"mileage": "30760 Miles",
+"color": "SUMMIT WHITE WHITE",
+"body_style": "Other",
+"drivetrain": "",
+"fuel": "Other",
+"url": "https://www.bonhamchrysler.com/inventory/Used_2023_CHEVROLET_COLORADO_-1GCPSCEK2P1236609",
+"image": "https://images.app.ridemotive.com/db510cdm0h3vu2xoq16yl80gaoyr"
+},
+{
+"vin": "1G11B5SL4EF277184",
+"title": "Used 2014 CHEVROLET MALIBU",
+"condition": "used",
+"year": "2014",
+"make": "CHEVROLET",
+"model": "MALIBU",
+"trim": "",
+"price_usd": 7720,
+"msrp_usd": null,
+"mileage": "104699 Miles",
+"color": "TAN",
+"body_style": "Other",
+"drivetrain": "",
+"fuel": "Other",
+"url": "https://www.bonhamchrysler.com/inventory/Used_2014_CHEVROLET_MALIBU_-1G11B5SL4EF277184",
+"image": "https://images.app.ridemotive.com/o0z1yxhgxkehwbqfwhw7c2v4uh4q"
+},
+{
 "vin": "1G1ZD5STXRF178744",
 "title": "Used 2024 Chevrolet Malibu LT",
 "condition": "used",
@@ -1428,24 +1482,6 @@
 "image": "https://images.app.ridemotive.com/7c4ibpzur6o6hq7eo5gm38dt93w7"
 },
 {
-"vin": "1FMJU1KTXLEB00051",
-"title": "Used 2020 Ford Expedition Limited",
-"condition": "used",
-"year": "2020",
-"make": "Ford",
-"model": "Expedition",
-"trim": "Limited",
-"price_usd": 18824,
-"msrp_usd": null,
-"mileage": "115405 Miles",
-"color": "Agate Black",
-"body_style": "Sport Utility",
-"drivetrain": "Rear Wheel Drive",
-"fuel": "Gasoline",
-"url": "https://www.bonhamchrysler.com/inventory/Used_2020_Ford_Expedition_Limited-1FMJU1KTXLEB00051",
-"image": "https://images.app.ridemotive.com/e20g6qck5fqzr3lvzaxyx1s0vlrb"
-},
-{
 "vin": "1FAFP34P43W313865",
 "title": "Used 2003 Ford Focus SE",
 "condition": "used",
@@ -1462,6 +1498,24 @@
 "fuel": "Gasoline",
 "url": "https://www.bonhamchrysler.com/inventory/Used_2003_Ford_Focus_SE-1FAFP34P43W313865",
 "image": "https://images.app.ridemotive.com/a2a38n4mokmqsmmus4hm8vi6aq96"
+},
+{
+"vin": "1FT8W2BT2LED32517",
+"title": "Used 2020 Ford Super Duty F-250 Lariat",
+"condition": "used",
+"year": "2020",
+"make": "Ford",
+"model": "Super Duty F-250",
+"trim": "Lariat",
+"price_usd": 44220,
+"msrp_usd": null,
+"mileage": "108312 Miles",
+"color": "Agate Black",
+"body_style": "SD Crew Cab",
+"drivetrain": "Four Wheel Drive",
+"fuel": "Diesel",
+"url": "https://www.bonhamchrysler.com/inventory/Used_2020_Ford_Super_Duty_F_250_Lariat-1FT8W2BT2LED32517",
+"image": "https://images.app.ridemotive.com/2s1sy8a8h4d6v47hyhwcyx2ln3gf"
 },
 {
 "vin": "1FD8W3G63DEB26063",
@@ -1533,7 +1587,7 @@
 "drivetrain": "Front Wheel Drive",
 "fuel": "Gasoline",
 "url": "https://www.bonhamchrysler.com/inventory/Used_2026_Honda_Civic_Si_-2HGFE1E53TH471776",
-"image": "https://images.app.ridemotive.com/hra2k368e0ez8urzku4etuijpexw"
+"image": "https://images.app.ridemotive.com/vybu1he25jxmkudy8cw5topla935"
 },
 {
 "vin": "5NMJE3DE7RH305618",
