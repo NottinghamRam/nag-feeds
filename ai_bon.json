@@ -787,7 +787,7 @@
 "make": "Ram",
 "model": "2500",
 "trim": "Big Horn",
-"price_usd": 74109,
+"price_usd": 69109,
 "msrp_usd": 79970,
 "mileage": "25 Miles",
 "color": "Diamond Black Crystal Pearlcoat",
@@ -1608,24 +1608,6 @@
 "image": "https://images.app.ridemotive.com/f3f1a83by3z49kotooa4xzhgn8px"
 },
 {
-"vin": "1C4RJHEG4S8667053",
-"title": "Used 2025 Jeep Grand Cherokee Summit",
-"condition": "used",
-"year": "2025",
-"make": "Jeep",
-"model": "Grand Cherokee",
-"trim": "Summit",
-"price_usd": 41997,
-"msrp_usd": null,
-"mileage": "28884 Miles",
-"color": "Bright White Clearcoat",
-"body_style": "Sport Utility",
-"drivetrain": "Four Wheel Drive",
-"fuel": "Gasoline",
-"url": "https://www.bonhamchrysler.com/inventory/Used_2025_Jeep_Grand_Cherokee_Summit-1C4RJHEG4S8667053",
-"image": "https://images.app.ridemotive.com/gyyxcb4gz94orfoj62vlnbwno86l"
-},
-{
 "vin": "1C4RJKAG6P8898577",
 "title": "Used 2023 Jeep Grand Cherokee L Altitude",
 "condition": "used",
@@ -1822,24 +1804,6 @@
 "fuel": "Gasoline",
 "url": "https://www.bonhamchrysler.com/inventory/Used_2021_Ram_1500_Classic_Warlock-1C6RR7LT0MS568164",
 "image": "https://images.app.ridemotive.com/82747df1jh8uilvao67coiu15n8x"
-},
-{
-"vin": "3C6UR5DJ2RG397282",
-"title": "Used 2024 Ram 2500 Big Horn",
-"condition": "used",
-"year": "2024",
-"make": "Ram",
-"model": "2500",
-"trim": "Big Horn",
-"price_usd": 37224,
-"msrp_usd": null,
-"mileage": "20235 Miles",
-"color": "Diamond Black Crystal Pearlcoat",
-"body_style": "Crew Cab",
-"drivetrain": "Four Wheel Drive",
-"fuel": "Gasoline",
-"url": "https://www.bonhamchrysler.com/inventory/Used_2024_Ram_2500_Big_Horn-3C6UR5DJ2RG397282",
-"image": "https://images.app.ridemotive.com/pg7i7mvdqnjzed843ip2ezd69sje"
 },
 {
 "vin": "3C6UR5DL5RG100877",
