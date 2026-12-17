@@ -474,24 +474,6 @@
 "image": "https://images.app.ridemotive.com/hw801fmhjlglz5rzcsk1at09gcka"
 },
 {
-"vin": "1C4PJXAN8TW200625",
-"title": "New 2026 Jeep Wrangler Sport",
-"condition": "new",
-"year": "2026",
-"make": "Jeep",
-"model": "Wrangler",
-"trim": "Sport",
-"price_usd": 33292,
-"msrp_usd": 41455,
-"mileage": "15 Miles",
-"color": "Bright White Clearcoat",
-"body_style": "2-door",
-"drivetrain": "Four Wheel Drive",
-"fuel": "Gasoline",
-"url": "https://www.ssdodge.com/inventory/New_2026_Jeep_Wrangler_Sport-1C4PJXAN8TW200625",
-"image": "https://images.app.ridemotive.com/bpzklf4bvzxlw0z6ru1rflosnq3v"
-},
-{
 "vin": "1C4PJXAN0TW186252",
 "title": "New 2026 Jeep Wrangler Sport",
 "condition": "new",
@@ -1597,7 +1579,7 @@
 "make": "Ford",
 "model": "Explorer",
 "trim": "Timberline",
-"price_usd": 28499,
+"price_usd": 28724,
 "msrp_usd": null,
 "mileage": "37247 Miles",
 "color": "Agate Black Metallic",
