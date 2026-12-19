@@ -643,7 +643,7 @@
 "make": "Ram",
 "model": "1500",
 "trim": "Tradesman",
-"price_usd": 41746,
+"price_usd": 42746,
 "msrp_usd": 49185,
 "mileage": "113 Miles",
 "color": "Bright White Clearcoat",
@@ -780,24 +780,6 @@
 "image": "https://images.app.ridemotive.com/tzv518mkzflt1rud9kunca0z5186"
 },
 {
-"vin": "1C6SRFGTXVN580666",
-"title": "New 2027 Ram 1500 Express",
-"condition": "new",
-"year": "2027",
-"make": "Ram",
-"model": "1500",
-"trim": "Express",
-"price_usd": 49701,
-"msrp_usd": 58130,
-"mileage": "15 Miles",
-"color": "Bright White Clearcoat",
-"body_style": "Crew Cab",
-"drivetrain": "Four Wheel Drive",
-"fuel": "Gasoline",
-"url": "https://www.ssdodge.com/inventory/New_2027_Ram_1500_Express-1C6SRFGTXVN580666",
-"image": "https://images.app.ridemotive.com/ejb3g4gibiyylcx0spnv4q7z4gam"
-},
-{
 "vin": "1C6SRFGT8TN424462",
 "title": "New 2026 Ram 1500 Warlock",
 "condition": "new",
@@ -850,6 +832,24 @@
 "fuel": "Hybrid",
 "url": "https://www.ssdodge.com/inventory/New_2026_Ram_1500_Warlock-1C6SRFGT4TN383280",
 "image": "https://images.app.ridemotive.com/cb68y6xwvaf535u372odoe94tuxk"
+},
+{
+"vin": "1C6SRFGTXVN580666",
+"title": "New 2027 Ram 1500 Express",
+"condition": "new",
+"year": "2027",
+"make": "Ram",
+"model": "1500",
+"trim": "Express",
+"price_usd": 50701,
+"msrp_usd": 58130,
+"mileage": "15 Miles",
+"color": "Bright White Clearcoat",
+"body_style": "Crew Cab",
+"drivetrain": "Four Wheel Drive",
+"fuel": "Gasoline",
+"url": "https://www.ssdodge.com/inventory/New_2027_Ram_1500_Express-1C6SRFGTXVN580666",
+"image": "https://images.app.ridemotive.com/ejb3g4gibiyylcx0spnv4q7z4gam"
 },
 {
 "vin": "1C6SRFLT3VN586041",
