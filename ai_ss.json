@@ -201,7 +201,7 @@
 "drivetrain": "Rear Wheel Drive",
 "fuel": "Gasoline",
 "url": "https://www.ssdodge.com/inventory/New_2027_Jeep_Grand_Cherokee_Laredo-1C4RJGAG4VC562658",
-"image": "https://images.app.ridemotive.com/ny4hlc1073zvvhkpez97xuafcyn7"
+"image": "https://images.app.ridemotive.com/9q63uvuius5qnzcpwijnvw13ytlx"
 },
 {
 "vin": "1C4RJGAG2VC562660",
@@ -960,6 +960,24 @@
 "image": "https://images.app.ridemotive.com/bnibidt6fjgteyabwgq13mb32o4g"
 },
 {
+"vin": "3C63R5CL3VG409576",
+"title": "New 2027 Ram 2500 Warlock",
+"condition": "new",
+"year": "2027",
+"make": "Ram",
+"model": "2500",
+"trim": "Warlock",
+"price_usd": 65544,
+"msrp_usd": 75990,
+"mileage": "50 Miles",
+"color": "Silver Zynith",
+"body_style": "Crew Cab",
+"drivetrain": "Four Wheel Drive",
+"fuel": "Diesel",
+"url": "https://www.ssdodge.com/inventory/New_2027_Ram_2500_Warlock-3C63R5CL3VG409576",
+"image": "https://images.app.ridemotive.com/aqa494etinwgp1rgqvtcwtd1e4ac"
+},
+{
 "vin": "3C63R5FL3TG302522",
 "title": "New 2026 Ram 2500 Laramie",
 "condition": "new",
@@ -1293,7 +1311,7 @@
 "trim": "M50i",
 "price_usd": 37224,
 "msrp_usd": null,
-"mileage": "74250 Miles",
+"mileage": "73829 Miles",
 "color": "Arctic Gray Metallic",
 "body_style": "Sports Activity Vehicle",
 "drivetrain": "All Wheel Drive",
@@ -1318,6 +1336,24 @@
 "fuel": "Gasoline",
 "url": "https://www.ssdodge.com/inventory/Used_2025_Chevrolet_Colorado_2WD_LT-1GCPSCEK5S1135931",
 "image": "https://images.app.ridemotive.com/sm7o9j95xkd2fp21jvjf48jxdqnb"
+},
+{
+"vin": "3GCPDCEK3PG364272",
+"title": "Used 2023 Chevrolet Silverado 1500 Custom Trail Boss",
+"condition": "used",
+"year": "2023",
+"make": "Chevrolet",
+"model": "Silverado 1500",
+"trim": "Custom Trail Boss",
+"price_usd": 35224,
+"msrp_usd": null,
+"mileage": "88580 Miles",
+"color": "Harvest Bronze Metallic",
+"body_style": "Crew Cab Pickup",
+"drivetrain": "Four Wheel Drive",
+"fuel": "Gasoline",
+"url": "https://www.ssdodge.com/inventory/Used_2023_Chevrolet_Silverado_1500_Custom_Trail_Boss-3GCPDCEK3PG364272",
+"image": "https://images.app.ridemotive.com/mz1pzzr73jnxl2k5fuj4h1rck77j"
 },
 {
 "vin": "1GCPAWEK9TZ207396",
@@ -1509,7 +1545,7 @@
 "trim": "RWD 2500 155",
 "price_usd": 23224,
 "msrp_usd": null,
-"mileage": "99623 Miles",
+"mileage": "99636 Miles",
 "color": "Cyber Gray Metallic",
 "body_style": "Cargo Van",
 "drivetrain": "Rear Wheel Drive",
@@ -1713,7 +1749,7 @@
 "drivetrain": "Four Wheel Drive",
 "fuel": "Gasoline",
 "url": "https://www.ssdodge.com/inventory/Used_2022_Ram_2500_Power_Wagon-3C6TR5EJ0NG251449",
-"image": "https://images.app.ridemotive.com/1h7if27rm0n9kbtxjtz83p6qup5x"
+"image": "https://images.app.ridemotive.com/csd06ochk9zuecvs5jjfq69gqyz1"
 },
 {
 "vin": "3C63R5FL2TG206848",
@@ -1822,6 +1858,24 @@
 "fuel": "Diesel",
 "url": "https://www.ssdodge.com/inventory/Used_2026_Ram_3500_Chassis_Cab_Tradesman-3C7WRTCL3TG167785",
 "image": "https://images.app.ridemotive.com/1cawvg1dlbu7w0ak54r7j53bid1a"
+},
+{
+"vin": "3C7WRNEL8RG371192",
+"title": "Used 2024 Ram 5500 Chassis Cab Tradesman",
+"condition": "used",
+"year": "2024",
+"make": "Ram",
+"model": "5500 Chassis Cab",
+"trim": "Tradesman",
+"price_usd": 58224,
+"msrp_usd": null,
+"mileage": "103418 Miles",
+"color": "Bright White Clearcoat",
+"body_style": "Crew Cab",
+"drivetrain": "Four Wheel Drive",
+"fuel": "Diesel",
+"url": "https://www.ssdodge.com/inventory/Used_2024_Ram_5500_Chassis_Cab_Tradesman-3C7WRNEL8RG371192",
+"image": "https://images.app.ridemotive.com/jx5h38mmodr8agbthiaioi9anuek"
 },
 {
 "vin": "JF2SLSTD0SH410538",
