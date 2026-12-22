@@ -10,10 +10,10 @@
 # Undo: a deleted branch can be restored from its merged PR page ("Restore branch").
 name: git-health
 on:
-  pull_request:
-    types: [closed]
+  # Dec 22: per-merge runs (~400 a month) dropped to save Actions minutes; a daily sweep
+  # deletes the same merged branches. The pull_request path below stays for a manual re-add.
   schedule:
-    - cron: "17 12 * * 1"   # Mondays ~6:17 AM Central
+    - cron: "17 12 * * *"   # daily ~6:17 AM Central
   push:
     branches: [main]
     paths: [".github/workflows/git-health.yml"]
