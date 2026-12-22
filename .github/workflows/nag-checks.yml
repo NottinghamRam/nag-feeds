@@ -10,6 +10,10 @@ permissions:
 jobs:
   checks:
     name: nag-checks
+    # Actions minutes (Dec 22, 90% of the month's free minutes used): a squash merge made by
+    # GitHub (committer web-flow) was already checked on its pull request, so the push run is
+    # skipped. A skipped job uses no minutes. Direct pushes to master are still checked.
+    if: github.event_name != 'push' || github.event.head_commit.committer.username != 'web-flow'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
