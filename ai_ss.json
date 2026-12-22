@@ -816,6 +816,24 @@
 "image": "https://images.app.ridemotive.com/ejb3g4gibiyylcx0spnv4q7z4gam"
 },
 {
+"vin": "1C6SRFJPXVN599536",
+"title": "New 2027 Ram 1500 Laramie",
+"condition": "new",
+"year": "2027",
+"make": "Ram",
+"model": "1500",
+"trim": "Laramie",
+"price_usd": 63322,
+"msrp_usd": 72800,
+"mileage": "515 Miles",
+"color": "Serrano Green Metallic",
+"body_style": "Crew Cab",
+"drivetrain": "Four Wheel Drive",
+"fuel": "Gasoline",
+"url": "https://www.ssdodge.com/inventory/New_2027_Ram_1500_Laramie-1C6SRFJPXVN599536",
+"image": "https://images.app.ridemotive.com/5txa4sdyqh4eqa2kexywnywuntv8"
+},
+{
 "vin": "1C6SRFLT3VN586041",
 "title": "New 2027 Ram 1500 Rebel",
 "condition": "new",
@@ -994,6 +1012,24 @@
 "fuel": "Diesel",
 "url": "https://www.ssdodge.com/inventory/New_2026_Ram_2500_Laramie-3C63R5FL3TG302522",
 "image": "https://images.app.ridemotive.com/10yhidsphm4ebbpd20jnp3k4d88p"
+},
+{
+"vin": "3C63R5FL9VG435076",
+"title": "New 2027 Ram 2500 Laramie",
+"condition": "new",
+"year": "2027",
+"make": "Ram",
+"model": "2500",
+"trim": "Laramie",
+"price_usd": 80027,
+"msrp_usd": 92110,
+"mileage": "15 Miles",
+"color": "Bright White Clearcoat",
+"body_style": "Crew Cab",
+"drivetrain": "Four Wheel Drive",
+"fuel": "Diesel",
+"url": "https://www.ssdodge.com/inventory/New_2027_Ram_2500_Laramie-3C63R5FL9VG435076",
+"image": "https://images.app.ridemotive.com/in4eo3mil885p3kj6nlcjpkclgxv"
 },
 {
 "vin": "3C63R5TL1VG385567",
@@ -1212,6 +1248,24 @@
 "image": "https://images.app.ridemotive.com/9552e0i3kr2rqfz5cfowl82ohsz7"
 },
 {
+"vin": "3C7WRTCL0VG436053",
+"title": "New 2027 Ram 3500 Chassis Cab Tradesman",
+"condition": "new",
+"year": "2027",
+"make": "Ram",
+"model": "3500 Chassis Cab",
+"trim": "Tradesman",
+"price_usd": 67172,
+"msrp_usd": 72530,
+"mileage": "15 Miles",
+"color": "Bright White Clearcoat",
+"body_style": "Crew Cab",
+"drivetrain": "Four Wheel Drive",
+"fuel": "Diesel",
+"url": "https://www.ssdodge.com/inventory/New_2027_Ram_3500_Chassis_Cab_Tradesman-3C7WRTCL0VG436053",
+"image": "https://images.app.ridemotive.com/94a5bm0xujiumuuqfecjcj7g1xql"
+},
+{
 "vin": "3C7WRTCL6VG412100",
 "title": "New 2027 Ram 3500 Chassis Cab Tradesman",
 "condition": "new",
@@ -1336,6 +1390,24 @@
 "fuel": "Gasoline",
 "url": "https://www.ssdodge.com/inventory/Used_2025_Chevrolet_Colorado_2WD_LT-1GCPSCEK5S1135931",
 "image": "https://images.app.ridemotive.com/sm7o9j95xkd2fp21jvjf48jxdqnb"
+},
+{
+"vin": "1G11B5SL4EF277184",
+"title": "Used 2014 Chevrolet Malibu LS",
+"condition": "used",
+"year": "2014",
+"make": "Chevrolet",
+"model": "Malibu",
+"trim": "LS",
+"price_usd": 9724,
+"msrp_usd": null,
+"mileage": "104710 Miles",
+"color": "Champagne Silver Metallic",
+"body_style": "Sedan",
+"drivetrain": "Front Wheel Drive",
+"fuel": "Gasoline",
+"url": "https://www.ssdodge.com/inventory/Used_2014_Chevrolet_Malibu_LS-1G11B5SL4EF277184",
+"image": "https://images.app.ridemotive.com/dvuoba6pl5s7vw2y9gobru8bvlen"
 },
 {
 "vin": "3GCPDCEK3PG364272",
@@ -1662,6 +1734,24 @@
 "image": "https://images.app.ridemotive.com/yz42k850n2y8uf9h990290rbq58g"
 },
 {
+"vin": "1C6JJTAG4PL517221",
+"title": "Used 2023 Jeep Gladiator Freedom",
+"condition": "used",
+"year": "2023",
+"make": "Jeep",
+"model": "Gladiator",
+"trim": "Freedom",
+"price_usd": 35224,
+"msrp_usd": null,
+"mileage": "29879 Miles",
+"color": "Sarge Green Clearcoat",
+"body_style": "Crew Cab",
+"drivetrain": "Four Wheel Drive",
+"fuel": "Gasoline",
+"url": "https://www.ssdodge.com/inventory/Used_2023_Jeep_Gladiator_Freedom-1C6JJTAG4PL517221",
+"image": "https://images.app.ridemotive.com/ms2zxtwffdbj51q6mal4olvxzvxm"
+},
+{
 "vin": "1C4RJFBT7MC621898",
 "title": "Used 2021 Jeep Grand Cherokee Limited",
 "condition": "used",
@@ -1698,6 +1788,24 @@
 "image": "https://images.app.ridemotive.com/rzb7985htaqh1gp722b9fz2si0ug"
 },
 {
+"vin": "1N4BL4EV6MN374333",
+"title": "Used 2021 Nissan Altima 2.5 SL",
+"condition": "used",
+"year": "2021",
+"make": "Nissan",
+"model": "Altima",
+"trim": "2.5 SL",
+"price_usd": 16224,
+"msrp_usd": null,
+"mileage": "124433 Miles",
+"color": "Super Black",
+"body_style": "Sedan",
+"drivetrain": "Front Wheel Drive",
+"fuel": "Gasoline",
+"url": "https://www.ssdodge.com/inventory/Used_2021_Nissan_Altima_2_5_SL-1N4BL4EV6MN374333",
+"image": "https://images.app.ridemotive.com/wnb0pkdj3nyl5152hp5affokmsmx"
+},
+{
 "vin": "1N6ED1EK9NN663052",
 "title": "Used 2022 Nissan Frontier PRO-4X",
 "condition": "used",
@@ -1732,6 +1840,24 @@
 "fuel": "Gasoline",
 "url": "https://www.ssdodge.com/inventory/Used_2022_Ram_1500_Limited-1C6SRFHT3NN185825",
 "image": "https://images.app.ridemotive.com/0j31wdv40vbdq08w5k8d07buxgd8"
+},
+{
+"vin": "1C6SRFJMXNN441882",
+"title": "Used 2022 Ram 1500 Laramie",
+"condition": "used",
+"year": "2022",
+"make": "Ram",
+"model": "1500",
+"trim": "Laramie",
+"price_usd": 37224,
+"msrp_usd": null,
+"mileage": "85787 Miles",
+"color": "Billet Silver Metallic Clearcoat",
+"body_style": "Crew Cab",
+"drivetrain": "Four Wheel Drive",
+"fuel": "Diesel",
+"url": "https://www.ssdodge.com/inventory/Used_2022_Ram_1500_Laramie-1C6SRFJMXNN441882",
+"image": "https://images.app.ridemotive.com/ljiw6rm7modud5upa9dkd1uj9lnq"
 },
 {
 "vin": "1C6SRFHT8NN141500",
