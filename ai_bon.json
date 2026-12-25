@@ -312,24 +312,6 @@
 "image": "https://images.app.ridemotive.com/p0cj70f1dsmnfibv7svnzj7m3amd"
 },
 {
-"vin": "1C4PJXDG1TW172664",
-"title": "New 2026 Jeep Wrangler Sport S",
-"condition": "new",
-"year": "2026",
-"make": "Jeep",
-"model": "Wrangler",
-"trim": "Sport S",
-"price_usd": 38734,
-"msrp_usd": 53795,
-"mileage": "5 Miles",
-"color": "Black Clearcoat",
-"body_style": "4-door",
-"drivetrain": "Four Wheel Drive",
-"fuel": "Gasoline",
-"url": "https://www.bonhamchrysler.com/inventory/New_2026_Jeep_Wrangler_Sport_S-1C4PJXDG1TW172664",
-"image": "https://images.app.ridemotive.com/rokxvtip0tinr4c0ec9dul9vkj1x"
-},
-{
 "vin": "1C4PJXDG9TW258126",
 "title": "New 2026 Jeep Wrangler Sport S",
 "condition": "new",
@@ -400,6 +382,24 @@
 "fuel": "Hybrid",
 "url": "https://www.bonhamchrysler.com/inventory/New_2027_Ram_1500_Tradesman-3C6RREGGXV4522563",
 "image": "https://images.app.ridemotive.com/c6sjrxy04okfh436ir30ta967qs4"
+},
+{
+"vin": "3C6RREGP4V4524468",
+"title": "New 2027 Ram 1500 Express",
+"condition": "new",
+"year": "2027",
+"make": "Ram",
+"model": "1500",
+"trim": "Express",
+"price_usd": 46413,
+"msrp_usd": 53380,
+"mileage": "8 Miles",
+"color": "Granite Crystal Metallic Clearcoat",
+"body_style": "Crew Cab",
+"drivetrain": "Rear Wheel Drive",
+"fuel": "Gasoline",
+"url": "https://www.bonhamchrysler.com/inventory/New_2027_Ram_1500_Express-3C6RREGP4V4524468",
+"image": "https://images.app.ridemotive.com/he4fa495ohl6xl703yyuy11wc7rp"
 },
 {
 "vin": "1C6SRFGT2TN392334",
@@ -1552,24 +1552,6 @@
 "fuel": "Gasoline",
 "url": "https://www.bonhamchrysler.com/inventory/Used_2025_Jeep_Grand_Cherokee_L_Altitude_X-1C4RJKAG7S8655143",
 "image": "https://images.app.ridemotive.com/0mggmhifvettajehcss80agxjwws"
-},
-{
-"vin": "1C4PJXFG8RW284321",
-"title": "Used 2024 Jeep Wrangler Rubicon",
-"condition": "used",
-"year": "2024",
-"make": "Jeep",
-"model": "Wrangler",
-"trim": "Rubicon",
-"price_usd": 30474,
-"msrp_usd": null,
-"mileage": "49430 Miles",
-"color": "Black Clearcoat",
-"body_style": "Sport Utility",
-"drivetrain": "Four Wheel Drive",
-"fuel": "Gasoline",
-"url": "https://www.bonhamchrysler.com/inventory/Used_2024_Jeep_Wrangler_Rubicon-1C4PJXFG8RW284321",
-"image": "https://images.app.ridemotive.com/h7ucjbpfz4ii90tdl9fud8r3yxdy"
 },
 {
 "vin": "1C4BJWFG9HL731789",
