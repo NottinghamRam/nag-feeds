@@ -1302,24 +1302,6 @@
 "image": "https://images.app.ridemotive.com/ndshf2zvw3dxia2gyc7waz1lqa51"
 },
 {
-"vin": "2C4RC1BG9PR620876",
-"title": "Used 2023 Chrysler Pacifica Touring L",
-"condition": "used",
-"year": "2023",
-"make": "Chrysler",
-"model": "Pacifica",
-"trim": "Touring L",
-"price_usd": 17224,
-"msrp_usd": null,
-"mileage": "75842 Miles",
-"color": "Brilliant Black Crystal Pearlcoat",
-"body_style": "Passenger Van",
-"drivetrain": "Front Wheel Drive",
-"fuel": "Gasoline",
-"url": "https://www.bonhamchrysler.com/inventory/Used_2023_Chrysler_Pacifica_Touring_L-2C4RC1BG9PR620876",
-"image": "https://images.app.ridemotive.com/9266zvpf0bkqtljm13mgx034gla7"
-},
-{
 "vin": "2C4RC1CG1PR619963",
 "title": "Used 2023 Chrysler Voyager LX",
 "condition": "used",
@@ -1426,24 +1408,6 @@
 "fuel": "Diesel",
 "url": "https://www.bonhamchrysler.com/inventory/Used_2020_Ford_Super_Duty_F_250_Lariat-1FT8W2BT2LED32517",
 "image": "https://images.app.ridemotive.com/2s1sy8a8h4d6v47hyhwcyx2ln3gf"
-},
-{
-"vin": "1FD8W3G63DEB26063",
-"title": "Used 2013 Ford Super Duty F-350 DRW XL",
-"condition": "used",
-"year": "2013",
-"make": "Ford",
-"model": "Super Duty F-350 DRW",
-"trim": "XL",
-"price_usd": 8741,
-"msrp_usd": null,
-"mileage": "220822 Miles",
-"color": "Oxford White",
-"body_style": "Crew Cab Chassis-Cab",
-"drivetrain": "RearWheelDrive",
-"fuel": "Flex",
-"url": "https://www.bonhamchrysler.com/inventory/Used_2013_Ford_Super_Duty_F_350_DRW_XL-1FD8W3G63DEB26063",
-"image": "https://images.app.ridemotive.com/drmo149mlu93mq5rc98lv09bi8gk"
 },
 {
 "vin": "1FTSX30F6YEB69075",
@@ -1687,7 +1651,7 @@
 "make": "Ram",
 "model": "2500",
 "trim": "Big Horn",
-"price_usd": 39215,
+"price_usd": 40224,
 "msrp_usd": null,
 "mileage": "62360 Miles",
 "color": "Granite Crystal Metallic Clearcoat",
