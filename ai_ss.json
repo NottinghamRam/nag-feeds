@@ -726,24 +726,6 @@
 "image": "https://images.app.ridemotive.com/q9yvi8bg48zhj74ya8kqp7bgtluk"
 },
 {
-"vin": "3C63R5CL5VG367332",
-"title": "New 2027 Ram 2500 Tradesman",
-"condition": "new",
-"year": "2027",
-"make": "Ram",
-"model": "2500",
-"trim": "Tradesman",
-"price_usd": 64278,
-"msrp_usd": 74560,
-"mileage": "141 Miles",
-"color": "Bright White Clearcoat",
-"body_style": "Crew Cab",
-"drivetrain": "Four Wheel Drive",
-"fuel": "Diesel",
-"url": "https://www.ssdodge.com/inventory/New_2027_Ram_2500_Tradesman-3C63R5CL5VG367332",
-"image": "https://images.app.ridemotive.com/81djcb2bn1xxekddf8k60a2pgkh7"
-},
-{
 "vin": "3C63R5CL2VG374190",
 "title": "New 2027 Ram 2500 Black Express",
 "condition": "new",
@@ -1876,24 +1858,6 @@
 "fuel": "Gasoline",
 "url": "https://www.ssdodge.com/inventory/Used_2025_Toyota_Tundra_Limited-5TFJA5DB4SX267503",
 "image": "https://images.app.ridemotive.com/bc9j76lkff9qzy5cawrws07yq1cm"
-},
-{
-"vin": "5TFWA5DB7RX228159",
-"title": "Used 2024 Toyota Tundra Limited",
-"condition": "used",
-"year": "2024",
-"make": "Toyota",
-"model": "Tundra",
-"trim": "Limited",
-"price_usd": 49725,
-"msrp_usd": null,
-"mileage": "38043 Miles",
-"color": "Magnetic Gray Metallic",
-"body_style": "CrewMax",
-"drivetrain": "Four Wheel Drive",
-"fuel": "Gasoline",
-"url": "https://www.ssdodge.com/inventory/Used_2024_Toyota_Tundra_Limited-5TFWA5DB7RX228159",
-"image": "https://images.app.ridemotive.com/cu4hqk3ivc1rs8atd12by1qvwt62"
 }
 ]
 }
