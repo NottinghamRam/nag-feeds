@@ -14,7 +14,7 @@ MUST NOT DO: edit any file; pass a feed with fewer than MIN_CARS cars (that is h
 Dry run: python3 .github/scripts/feed_checks.py   (same checks, read-only, prints the report)
 """
 import csv, gzip, json, os, re, sys
-MIN_CARS = 100
+MIN_CARS = 75  # floor lowered from 100 (Scott Jan 2 2027 6:33 AM CT: "Okay, change the floor to 75")
 STORES = {"ss": ("Sulphur Springs Dodge", "ssdodge.com"), "bon": ("Bonham Chrysler", "bonhamchrysler.com")}
 CODE_NAME = {"45766": "Sulphur Springs Dodge", "550": "Bonham Chrysler"}  # Merchant Center store codes
 REQUIRED = ["id", "vin", "title", "link", "image_link", "price", "condition", "brand", "model", "year", "availability", "store_code", "dealership_name"]
